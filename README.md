@@ -1,16 +1,32 @@
-## Hi there 👋
 
-<!--
-**requia-dembark/requia-dembark** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Requia 👋
 
-Here are some ideas to get you started:
+### 🎓 About Me
+- I'm a Data Engineering student from Morocco 🇲🇦
+- Passionate about Data, Technology, and Problem Solving.
+- Interested in Data Engineering and Data Analysis.
+- Currently working on improving my technical skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Technologies & Tools
+- Python
+- SQL
+- PostgreSQL
+- Excel
+- Git & GitHub
+
+### 🌱 Currently Learning
+- Data Engineering fundamentals
+- Database Management
+- Data Processing
+
+### 🎯 My Goals
+- Build practical data projects.
+- Improve my programming skills.
+- Explore the world of Data Engineering.
+
+### 📫 Connect With Me
+- LinkedIn:www.linkedin.com/in/requia-dembark
+
+---
+⭐ Thanks for visiting my profile!
+
