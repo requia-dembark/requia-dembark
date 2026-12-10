@@ -13,7 +13,7 @@ Improving my skills in Python, SQL, and Data Engineering.<br>Beginner-friendly D
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=requia-dembark&theme=jolly&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=requia-dembark&icon=0&color=blueviolet)](https://visitcount.itsvg.in)
+[![](https://komarev.com/ghpvc/?username=requia-dembark&icon=0&color=blueviolet)]![](https://komarev.com/ghpvc/?username=requia-dembark&label=Profile%20views&color=0e75b6&style=flat)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
